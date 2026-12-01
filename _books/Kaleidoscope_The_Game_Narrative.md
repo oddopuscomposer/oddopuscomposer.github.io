@@ -9,8 +9,8 @@ categories: game-narrative
 tags: game-writing
 buy_link: 
 started: 2026
-finished: 2026
-released: 2026
+finished: 2026-11
+released: 2026-11
 stars: 3.75
 goodreads_review:
 status: Finished
