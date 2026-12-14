@@ -329,13 +329,13 @@ ninja.data = [{
             },},{id: "news-new-website-is-live-and-i-m-working-out-some-of-the-wrinkles-sparkles-blush",
           title: 'New website is live, and I’m working out some of the wrinkles! :sparkles:...',
           description: "",
-          section: "News",},{id: "projects-philanthropic-ghost",
-          title: 'Philanthropic Ghost',
-          description: "with background image",
+          section: "News",},{id: "projects-daemon-dolls",
+          title: 'Daemon Dolls',
+          description: "Traditional Roguelike Prototype 1",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project/";
-            },},{id: "projects-project-2",
-          title: 'project 2',
+            },},{id: "projects-philanthropic-ghost",
+          title: 'Philanthropic Ghost',
           description: "a project with a background image and giscus comments",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_project/";
