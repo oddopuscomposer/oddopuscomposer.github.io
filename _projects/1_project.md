@@ -71,7 +71,7 @@ The player character wakes up in the apartment, a safe space that is the only st
   - [] Body Modification Wetwear
   - [] Weapons
   - [] Armor
-<aside><p> what would cyberpunkness be without a hacking mechanic</p></aside>
+what would cyberpunkness be without a hacking mechanic
 
 #### Stretch Goals (no particular order) 
 - [] City layering (skybridges) and underground gritty community
