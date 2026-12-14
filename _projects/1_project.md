@@ -109,8 +109,7 @@ I have less direct and more overall application of Halberstam’s and Freeman’
 </div>
 
 You can also put regular text between your rows of images, even citations. 
-Say you wanted to write a bit about your project before you posted the rest of the images.
-You describe how you toiled, sweated, _bled_ for your project, and then... you reveal its glory in the next row of images.
+
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-8 mt-3 mt-md-0">
@@ -141,4 +140,4 @@ Outside your apartment, monolithic brutalist buildings of sharp geometric angles
 **This is the first section of my design document on Prototype 1 with some goal tregectory and progress updates. If you would like to delve deeper into nitty gritty rainsoaked neon lit patinaed the utter mess of world-building and lore I have for this game, please feel free to check out my full document for this project here.**
 
 
-{% endraw %}
+
