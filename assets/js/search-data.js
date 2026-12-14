@@ -131,8 +131,8 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/FireEmblemThreeHouses/";
-            },},{id: "books-from-ascii-art-to-comic-sans",
-          title: 'From ASCII Art to Comic Sans',
+            },},{id: "books-the-timeless-way-of-building",
+          title: 'The Timeless Way of Building',
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/FromASCIIArtToComicSans/";
