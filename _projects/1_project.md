@@ -33,55 +33,55 @@ The player character wakes up in the apartment, a safe space that is the only st
 
 #### Map of Development (Minimum Viable Goals)
 
-- [] Basic Game Systems
-    - [] UI
-        - [] Message log readout of actions, stats, and status
-    - [] Menu
-        - [] Start screen & options menu (quit & keybindings, eventual graphic select & sound)
+- [ ] Basic Game Systems
+    - [ ] UI
+        - [ ] Message log readout of actions, stats, and status
+    - [ ] Menu
+        - [ ] Start screen & options menu (quit & keybindings, eventual graphic select & sound)
     - [] Turn-based and multi-bump actions (walk, attack, talk, use item/skill) 
 - [x] Narrative
-- [] Conflict Systems
-  - [] Health
-  - [] Ranged
-  - [] Bump Attack (Melee)
-  - [] Ranged
-    - [] Bullets
-  - [] Hack System
-    - [] Z-axis Grid Map
-  - [] Surveillance mechanic (NPCs/cameras can have field of view and opinions)
-- [] Procedural World
-  - [] Apartment (static)
-    - [] Overlay loft
-  - [] City Exterior (proc-gen with trace)
-    - [] skybridges
-  - [] SkyScraper Interior (proc-gen with static core)
-    - [] Floor by floor themes (executive, public, maintenance, data centre)
-  - [] Bar
-  - [] Hideout
-  - [] Entity Placement
-  - [] Weather (enviromental effects)
-  - [] Radio (signal response and proc-gen barks)
+- [ ] Conflict Systems
+  - [ ] Health
+  - [ ] Ranged
+  - [ ] Bump Attack (Melee)
+  - [ ] Ranged
+    - [ ] Bullets
+  - [ ] Hack System
+    - [ ] Z-axis Grid Map
+  - [ ] Surveillance mechanic (NPCs/cameras can have field of view and opinions)
+- [ ] Procedural World
+  - [ ] Apartment (static)
+    - [ ] Overlay loft
+  - [ ] City Exterior (proc-gen with trace)
+    - [ ] skybridges
+  - [ ] SkyScraper Interior (proc-gen with static core)
+    - [ ] Floor by floor themes (executive, public, maintenance, data centre)
+  - [ ] Bar
+  - [ ] Hideout
+  - [ ] Entity Placement
+  - [ ] Weather (enviromental effects)
+  - [ ] Radio (signal response and proc-gen barks)
 - [ ] Procedural People (NPC vectors with basic simple response AI)
-  - [] Handles (proc-gen names)
-  - [] Personality
-  - [] Faction
-  - [] Equipment
-  - [] History
-- [] Equipment
-  - [] Body Modification Wetwear
-  - [] Weapons
-  - [] Armor
-what would cyberpunkness be without a hacking mechanic
+  - [ ] Handles (proc-gen names)
+  - [ ] Personality
+  - [ ] Faction
+  - [ ] Equipment
+  - [ ] History
+- [ ] Equipment
+  - [ ] Body Modification Wetwear
+  - [ ] Weapons
+  - [ ] Armor
+<aside>what would cyberpunkness be without a hacking mechanic</aside>
 
 #### Stretch Goals (no particular order) 
-- [] City layering (skybridges) and underground gritty community
-- [] Tool Tip context for any tile
-- [] Weather and environmental effects 
-- [] Save and loading (addition menu option) 
-- [] End goal win condition (simply destroy three data centres at the top of different skyscrapers?) 
-- [] Alt graphics in option menu
-- [] Adding sound, radio referencing 
-- [] City building view upon entry (to give a hint of number of floors and level size adjustment)
+- [ ] City layering (skybridges) and underground gritty community
+- [ ] Tool Tip context for any tile
+- [ ] Weather and environmental effects 
+- [ ] Save and loading (addition menu option) 
+- [ ] End goal win condition (simply destroy three data centres at the top of different skyscrapers?) 
+- [ ] Alt graphics in option menu
+- [ ] Adding sound, radio referencing 
+- [ ] City building view upon entry (to give a hint of number of floors and level size adjustment)
 
 ### 1.2 Queer Theory & Traditional Conventions currently guiding development. 
 
@@ -90,13 +90,13 @@ Part of the crux of this triangulation of prototype development is exploring dif
 **Reclamation of the Monstrous Body and Self Definition (Character-centric Identity)**
 Preciado's personal augmentation and Stryker's self-definition. This informs the equipment system of wetwear and self-adjustment modifications of body consumables and continues as statement of inversion of the cyberpsychosis trope of transhumanist dystopic sci-fi. 
 
-**Architecture and Hauntology of Mapped space (procedural generation & grid-based architecture)**
+**Architecture and Hauntology of Mapped space (Procedural Generation & Grid-based Architecture)**
 The manifested game ever-changing and 'unworlding', but with hauntological traces. This echoes Halberstam’s Anarchitecture and Fisher’s Hauntology (which he builds from atop Foucault’s concept). Reflected in systems of procedural generation at large, but particularly in spaces generated with traces of previous iteration in the outdoor cityscape, office interiors, and weather. 
 
-**The Identity Glitch Surveillance (proc gen obfuscation)**
+**The Identity Glitch Surveillance (Proc-gen Obfuscation)**
 From panopticon and power/knowledge concepts of Foucault, to Legacy's queer/BIPOC recognition through system glitches, to Ahmed's Phenomenology of bias space given your identity, the surveillance of space is reflected in mechanical systems such as literally hacking of systems e.g. cameras and signal tracking, also mimics panopticon in the sense of a reverse FOW. This is mirrored in broadcast news & message logs, with the potential of an unreliable confession. 
 
-**Queer Art of Failure and Chronormativity (permadeath, runs).**
+**Queer Art of Failure and Chronormativity (Permadeath, Runs).**
 I have less direct and more overall application of Halberstam’s and Freeman’s concepts but they are easily applied to elements including aging of equipment and turn-based adjustment such as overclocking to have two action turns, and the narrative aspect of ghosting echoes. Other mechanics around relationships lingering between factions and flagging support11. Perhaps this can also even be reflected in the z-axis of existence on the grid duel locking with the "meat" space.
 
 <div class="row">
