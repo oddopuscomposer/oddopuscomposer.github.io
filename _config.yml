@@ -3,7 +3,7 @@
 # -----------------------------------------------------------------------------
 
 title: blank # the website title (if blank, full name will be used instead)
-first_name: Alix
+first_name: Alexandra
 middle_name: B.
 last_name: Leonhart
 contact_note: >
@@ -191,7 +191,7 @@ exclude:
   - README.md
   - readme_preview/
   - vendor
-  - _projects/?_project.md
+#  - _projects/?_project.md
 keep_files:
   - CNAME
   - .nojekyll
