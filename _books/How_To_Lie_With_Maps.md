@@ -12,12 +12,9 @@ started: 2026
 finished: 
 released: 1991
 stars: 
-status: queued
+status: reading
 ---
 
-Still to read. Though <i>How to Lie with Maps</i> came out in 1991, I am reading the third edition from 2018.
+Still in the process of reading. Though <i>How to Lie with Maps</i> came out in 1991, I am reading the third edition from 2018.
 
-<b>Quick Synoposis</b>:
-
-<b>Thoughts</b>:
 
