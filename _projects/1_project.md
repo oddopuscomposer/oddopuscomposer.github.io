@@ -108,7 +108,7 @@ I have less direct and more overall application of Halberstam’s and Freeman’
     This image can also have a caption. It's like magic.
 </div>
 
-You can also put regular text between your rows of images, even citations <d-footnote>If I want to footnote something</d-footnote>
+You can also put regular text between your rows of images, even citations. 
 Say you wanted to write a bit about your project before you posted the rest of the images.
 You describe how you toiled, sweated, _bled_ for your project, and then... you reveal its glory in the next row of images.
 
