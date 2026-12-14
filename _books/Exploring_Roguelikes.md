@@ -8,10 +8,10 @@ isbn:  # use ISBN to fetch cover (if no `olid` is provided, dashes are optional)
 categories: game-history roguelikes
 tags: procedural-generation game-studies
 started: 2026-06
-finished: 2026
+finished: 
 released: 2020
 stars: 
 status: reading
 ---
 
-Excited by this massive book, I have jsut started reading it.
+Excited by this massive book, I have just started reading it. Though this work tends to be utilised as a flip-through reference, I am attempting to read it directly, section to section when I can.
