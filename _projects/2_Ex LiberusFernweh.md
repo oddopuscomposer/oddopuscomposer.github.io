@@ -6,7 +6,7 @@ img:
 importance: 2
 category: Games
 giscus_comments: true
-tags: [Ex-Liberus-Fernweh, game-development, traditional-roguelike]
+tags: [ex-liberus-fernweh, game-development, traditional-roguelike]
 toc:
   sidebar: left 
 ---
