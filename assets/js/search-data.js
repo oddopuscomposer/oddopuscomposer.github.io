@@ -341,49 +341,44 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "projects-daemon-dolls",
           title: 'Daemon Dolls',
-          description: "Traditional Roguelike Prototype 1",
+          description: "Cyberpunk Traditional Roguelike Prototype 1",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_Deamon_Dolls/";
-            },},{id: "projects-fernweh-39-s-athenaeum",
-          title: 'Fernweh&amp;#39;s Athenaeum',
-          description: "a project with a background image and giscus comments",
+            },},{id: "projects-fernweh-39-s-athenaeum-dérive",
+          title: 'Fernweh&amp;#39;s Athenaeum Dérive',
+          description: "A fae wild traditional roguelike",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_FernwehsAthenaeum/";
-            },},{id: "projects-project-3-with-very-long-name",
-          title: 'project 3 with very long name',
-          description: "a project that redirects to another website",
+            },},{id: "projects-prototype-3",
+          title: 'Prototype 3',
+          description: "Traditional Roguelike Prototype 3",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/3_project/";
+              window.location.href = "/projects/3_Prototype3/";
             },},{id: "projects-project-4",
           title: 'project 4',
           description: "another without an image",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/4_project/";
-            },},{id: "projects-project-5",
-          title: 'project 5',
-          description: "a project with a background image",
+              window.location.href = "/projects/4_Figments/";
+            },},{id: "projects-the-machines-vagary-heart",
+          title: 'The Machines Vagary Heart',
+          description: "A Game Boy post-apocalypse puzzle game",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/5_project/";
-            },},{id: "projects-project-6",
-          title: 'project 6',
-          description: "a project with no image",
+              window.location.href = "/projects/5_MachineVagaryHeart/";
+            },},{id: "projects-optimistic-apocalypse",
+          title: 'Optimistic Apocalypse',
+          description: "A quirky concept album about falling in love with monsters",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/6_OptimisticApocalypse/";
+            },},{id: "projects-optimistic-apocalypse",
+          title: 'Optimistic Apocalypse',
+          description: "A quirky concept album about falling in love with monsters",
           section: "Projects",handler: () => {
               window.location.href = "/projects/6_project/";
-            },},{id: "projects-project-7",
-          title: 'project 7',
-          description: "an other project with a background image and giscus comments",
+            },},{id: "projects-gay-girl-glitch",
+          title: 'Gay Girl Glitch',
+          description: "A delightfully loquacious queer indie rock",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/7_project/";
-            },},{id: "projects-project-8",
-          title: 'project 8',
-          description: "a project with no image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/8_project/";
-            },},{id: "projects-project-9",
-          title: 'project 9',
-          description: "another project with an image 🎉",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/9_project/";
+              window.location.href = "/projects/7_Gay_Girl_Glitch/";
             },},{
         id: 'social-bluesky',
         title: 'Bluesky',
