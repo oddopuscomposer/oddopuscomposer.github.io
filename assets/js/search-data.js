@@ -346,7 +346,7 @@ ninja.data = [{
               window.location.href = "/projects/1_Deamon_Dolls/";
             },},{id: "projects-fernweh-39-s-athenaeum-dérive",
           title: 'Fernweh&amp;#39;s Athenaeum Dérive',
-          description: "A fae wild traditional roguelike",
+          description: "A fae wild traditional roguelike prototype 2",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_FernwehsAthenaeum/";
             },},{id: "projects-prototype-3",
@@ -354,9 +354,9 @@ ninja.data = [{
           description: "Traditional Roguelike Prototype 3",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_Prototype3/";
-            },},{id: "projects-project-4",
-          title: 'project 4',
-          description: "another without an image",
+            },},{id: "projects-figments",
+          title: 'Figments',
+          description: "A Dream Mapped Fabled World",
           section: "Projects",handler: () => {
               window.location.href = "/projects/4_Figments/";
             },},{id: "projects-the-machines-vagary-heart",
