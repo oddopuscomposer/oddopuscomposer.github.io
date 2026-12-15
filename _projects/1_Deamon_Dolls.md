@@ -1,19 +1,22 @@
 ---
 layout: page
 title: Daemon Dolls
-description: Cyberpunk Traditional Roguelike Prototype 1
+description: *A cyberpunk traditional roguelike prototype exploring queer embodiment, assembly, and surveillance through structural convention rather than surface representation*
 img: assets/img/ProjectPhotos/Bleh3.png
 importance: 1
 category: Games
 related_publications: false
 tags: [DaemonDolls, game-development, traditional-roguelike]
 toc:
-  sidebar: left 
+  toc:
+  - name:1. Premise & Design Thesis 
+  - name: 1.1 Core Gameplay Loop
+    subsections:
+        - name: Map of Development
+  - name: 1.2 Queer Theory & Traditional Conventions
+    subsections:
+        - name: Full Design Document
 ---
-
-# Daemon Dolls 
-
-*A cyberpunk traditional roguelike prototype exploring queer embodiment, assembly, and surveillance through structural convention rather than surface representation*
 
 Tags: [PhD Studies](https://), [Daemon Dolls Related Posts](https://).
 
@@ -36,14 +39,17 @@ The player character wakes up in the apartment, a safe space that is the only st
 -    Across runs, only the apartment, its stored contents, and the character's docket - the system's memory of you - have the potential to persist. This might be reflected in mere 'digital ghosts' or 'echoes' referencing a previous playthrough. 
 -   Loose Win Condition: while the game can continue indefinitely, such is often the nature of Roguelikes, the planned loose win condition to retrieve your own uncorrupted origin-file from the deepest, most heavily-ICE'd4 layer of netspace only accessible after breaking into a corporate headquarters, destroying 3 data centres, and ultimately freeing yourself from the collected profile of you.  
 
-#### Map of Development (Minimum Viable Goals)
+#### Map of Development
 
+{% tabs Checklist %}
+{% tab Checklist Goals %}
+** The Baseline Development Goals **
 - [ ] Basic Game Systems
     - [ ] UI
         - [ ] Message log readout of actions, stats, and status
     - [ ] Menu
         - [ ] Start screen & options menu (quit & keybindings, eventual graphic select & sound)
-    - [] Turn-based and multi-bump actions (walk, attack, talk, use item/skill) 
+    - [ ] Turn-based and multi-bump actions (walk, attack, talk, use item/skill) 
 - [x] Narrative
 - [ ] Conflict Systems
   - [ ] Health
@@ -78,7 +84,9 @@ The player character wakes up in the apartment, a safe space that is the only st
   - [ ] Armor
 <aside>what would cyberpunkness be without a hacking mechanic</aside>
 
-#### Stretch Goals (no particular order) 
+{% endtab %}
+{% tab Checklist StretchGoals %}
+** Stretch Goals (no particular order) **
 - [ ] City layering (skybridges) and underground gritty community
 - [ ] Tool Tip context for any tile
 - [ ] Weather and environmental effects 
@@ -88,9 +96,13 @@ The player character wakes up in the apartment, a safe space that is the only st
 - [ ] Adding sound, radio referencing 
 - [ ] City building view upon entry (to give a hint of number of floors and level size adjustment)
 
-### 1.2 Queer Theory & Traditional Conventions currently guiding development. 
+{% endtab %}
+{% endtabs %}
+{% enddetails %}
 
-Part of the crux of this triangulation of prototype development is exploring different methods of mapping queer embodiment theory onto established traditional roguelike conventions5. I wanted to share my current exploration intersection thoughts and stacks of development that might be resonating at those junctions. 
+#### 1.2 Queer Theory & Traditional Conventions
+
+Part of the crux of this triangulation of prototype development is exploring different methods of mapping queer embodiment theory onto established traditional roguelike conventions5 to guide development. I wanted to share my current exploration intersection thoughts and stacks of development that might be resonating at those junctions. 
 
 **Reclamation of the Monstrous Body and Self Definition (Character-centric Identity)**
 Preciado's personal augmentation and Stryker's self-definition. This informs the equipment system of wetwear and self-adjustment modifications of body consumables and continues as statement of inversion of the cyberpsychosis trope of transhumanist dystopic sci-fi. 
@@ -141,7 +153,7 @@ You play a decommissioned doll. You are not sure how you escaped, but you are cu
 Outside your apartment, monolithic brutalist buildings of sharp geometric angles and windowed commercial towers scrape the sky, smudged by dirty rain, and gleam electrically through the night. A growing and dying labyrinth corridor which hums and flickers, prowled by street gangs and desperate corporate sycophants. CRTs wash faces in a green and amber glow, and neon signs cast a saudade from a more optimistic past. The aroma of overheating heatsink ventilation and smoked circuit boards is commonplace, as is the sounds of rhythmic keyboards supported by the under-growl of a constant mainframe hum. Home sweet home, the city is yours tonight. 
 
 ---
-
+#### Full Design Document
 **This is the first section of my design document on Prototype 1 with some goal tregectory and progress updates. If you would like to delve deeper into nitty gritty rainsoaked neon lit patinaed the utter mess of world-building and lore I have for this game, please feel free to check out my [full document for this project here]({{ '/assets/pdf/paper.pdf' }}).**
 
 
