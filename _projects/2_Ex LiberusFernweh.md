@@ -1,12 +1,12 @@
 ---
 layout: page
-title:  Fernweh's Athenaeum Dérive 
+title:  Ex Liberus Fernweh 
 description: A fae wild traditional roguelike prototype 2
 img:
 importance: 2
 category: Games
 giscus_comments: true
-tags: [FernwehsAthenaeum, game-development, traditional-roguelike]
+tags: [Ex-Liberus-Fernweh, game-development, traditional-roguelike]
 toc:
   sidebar: left 
 ---
@@ -17,7 +17,7 @@ toc:
 
 ### 1. Premise & Design Thesis 
 
-Fernweh's Athenaeum (or Fernweh Dérive)  is set in a dark surreal fae land, where creatures have unfamiliar temperaments and whims; the player character starts off as a freshly fetched individual into a grand library to serve as shelving and retrieving books. Inspired by media such as Jonathan Strange & Mr Norrell, Over the Garden Wall, and Otherside Picnic. Writings like Mark Fisher's Weird & Eerie, Garth Nix's Abhorsen series, and TTRPG Changeling: THe Lost, the player can either delve deep into the mysterious library or look to escape and take their chances in the dangerously uncanny wilds.
+*Ex Liberus Fernweh: an Athenaeum Dérive* is set in a dark surreal fae land, where creatures have unfamiliar temperaments and whims; the player character starts off as a freshly fetched individual into a grand library to serve as shelving and retrieving books. Inspired by media such as Jonathan Strange & Mr Norrell, Over the Garden Wall, and Otherside Picnic. Writings like Mark Fisher's Weird & Eerie, Garth Nix's Abhorsen series, and TTRPG Changeling: THe Lost, the player can either delve deep into the mysterious library or look to escape and take their chances in the dangerously uncanny wilds.
 
 **Core design thesis**: unstable
 system agnostic and ever-changing

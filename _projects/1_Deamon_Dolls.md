@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Daemon Dolls
-description: A cyberpunk traditional roguelike prototype exploring queer embodiment, assembly, and surveillance through structural convention rather than surface representation
+description: A cyberpunk traditional roguelike PhD prototype 1
 img: assets/img/ProjectPhotos/Bleh3.png
 importance: 1
 category: Games
@@ -12,6 +12,7 @@ toc:
 ---
 
 Tags: [PhD Studies](https://), [Daemon Dolls Related Posts](https://).
+*A cyberpunk traditional roguelike prototype exploring queer embodiment, assembly, and surveillance through structural convention rather than surface representation*
 
 ## 1. Premise & Design Thesis 
 
