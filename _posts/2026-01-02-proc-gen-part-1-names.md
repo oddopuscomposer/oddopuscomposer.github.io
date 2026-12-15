@@ -66,7 +66,7 @@ Proc-gen, in short, is a matter of control and intent. We can make things 
 
 <div class="row mt-2">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/blog_images/Obiwan.gif" class="float-right img-fluid rounded z-depth-1" max-width="268px" title="Gif of Obiwan saying of course I know him. He's me." %}
+        {% include figure.liquid loading="eager" path="assets/img/blog_images/starobiwan.gif" class="float-right img-fluid rounded z-depth-1" max-width="268px" title="Gif of Obiwan saying of course I know him. He's me." %}
     </div>
     <div class="col-sm mt-2 mt-md-0">
   This is the main heart, appeal, and joy of procedural generation. There is no canonical world; it is different for each playthrough. Even as a game developer, you get to be surprised and delighted by the emergence of your creation, a personal terrarium for you or the players’ exploration.
