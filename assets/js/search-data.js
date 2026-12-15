@@ -369,11 +369,6 @@ ninja.data = [{
           description: "A quirky concept album about falling in love with monsters",
           section: "Projects",handler: () => {
               window.location.href = "/projects/6_OptimisticApocalypse/";
-            },},{id: "projects-optimistic-apocalypse",
-          title: 'Optimistic Apocalypse',
-          description: "A quirky concept album about falling in love with monsters",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/6_project/";
             },},{id: "projects-gay-girl-glitch",
           title: 'Gay Girl Glitch',
           description: "A delightfully loquacious queer indie rock",
