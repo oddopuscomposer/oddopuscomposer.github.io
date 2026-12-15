@@ -8,18 +8,12 @@ category: Games
 related_publications: false
 tags: [DaemonDolls, game-development, traditional-roguelike]
 toc:
-  - name:1. Premise & Design Thesis 
-  - name: 1.1 Core Gameplay Loop
-    subsections:
-        - name: Map of Development
-  - name: 1.2 Queer Theory & Traditional Conventions
-    subsections:
-        - name: Full Design Document
+  sidebar: left
 ---
 
 Tags: [PhD Studies](https://), [Daemon Dolls Related Posts](https://).
 
-### 1. Premise & Design Thesis 
+## 1. Premise & Design Thesis 
 
 Daemon Dolls is set in a stratified, technofascist near-future city, blending cyberpunk vibes, Judge Dredd–style total-discretion policing, and Frankenstein-adjacent biotechnological assembly, filtered through 80s retrofuturist aesthetics inspired by Blade Runner, Ghost in a Shell, TTRPGs such as Transhuman Space & Cyberpunk 2020. 
 
@@ -99,7 +93,7 @@ The player character wakes up in the apartment, a safe space that is the only st
 {% endtabs %}
 {% enddetails %}
 
-#### 1.2 Queer Theory & Traditional Conventions
+### 1.2 Queer Theory & Traditional Conventions
 
 Part of the crux of this triangulation of prototype development is exploring different methods of mapping queer embodiment theory onto established traditional roguelike conventions5 to guide development. I wanted to share my current exploration intersection thoughts and stacks of development that might be resonating at those junctions. 
 
@@ -152,7 +146,7 @@ You play a decommissioned doll. You are not sure how you escaped, but you are cu
 Outside your apartment, monolithic brutalist buildings of sharp geometric angles and windowed commercial towers scrape the sky, smudged by dirty rain, and gleam electrically through the night. A growing and dying labyrinth corridor which hums and flickers, prowled by street gangs and desperate corporate sycophants. CRTs wash faces in a green and amber glow, and neon signs cast a saudade from a more optimistic past. The aroma of overheating heatsink ventilation and smoked circuit boards is commonplace, as is the sounds of rhythmic keyboards supported by the under-growl of a constant mainframe hum. Home sweet home, the city is yours tonight. 
 
 ---
-#### Full Design Document
+### Full Design Document
 **This is the first section of my design document on Prototype 1 with some goal tregectory and progress updates. If you would like to delve deeper into nitty gritty rainsoaked neon lit patinaed the utter mess of world-building and lore I have for this game, please feel free to check out my [full document for this project here]({{ '/assets/pdf/paper.pdf' }}).**
 
 
