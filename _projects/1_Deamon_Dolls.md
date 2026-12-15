@@ -92,7 +92,6 @@ The player character wakes up in the apartment, a safe space that is the only st
 
 {% endtab %}
 {% endtabs %}
-{% enddetails %}
 
 ### 1.2 Queer Theory & Traditional Conventions
 
