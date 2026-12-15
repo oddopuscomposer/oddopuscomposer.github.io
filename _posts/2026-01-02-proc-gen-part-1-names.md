@@ -138,7 +138,7 @@ Names are what are called forth from parents and loved ones for acknowledgement 
 
 Author Mark J. P. Wolf writing on subcreation and invented languages, notes that a name "has the potential to cast a new light on the things it names, by emphasizing certain aspects about them or relating them to each in new ways through linguistic similarities" even if, naming is a comparatively shallow act of invention compared to an entire language. Still a name projects to the world what something is.
 
-<aside><p>"Names should always have resonance, but they are given by others" - Dirk Krecker (fine artist, quote from *Typewriter Art* pg 127)</p></aside>
+<aside><p>"Names should always have resonance, but they are given by others" - Dirk Krecker (fine artist, quote from <i>Typewriter Art</i> pg 127)</p></aside>
 
 In Pokémon *nuzlocke* challenges, a self imposed gameplay based on player constraints revolving around Pokémon, one core component is to *name* every Pokémon you catch to build attachment and push against the flippant casualness the game otherwise encourages you to use cycling through intelligent creatures.
 
