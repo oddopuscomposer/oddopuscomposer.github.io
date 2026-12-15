@@ -1,7 +1,7 @@
 ---
 layout: page
-title:  Fernweh's Athenaeum 
-description: a project with a background image and giscus comments
+title:  Fernweh's Athenaeum Dérive 
+description: A fae wild traditional roguelike
 img:
 importance: 2
 category: Games
@@ -15,7 +15,7 @@ tags: [FernwehsAthenaeum, game-development, traditional-roguelike]
 
 ### 1. Premise & Design Thesis 
 
-Fernweh's Athenaeum is set in a dark surreal fae land, where creatures have unfamiliar temperaments and whims; the player character starts off as a freshly fetched individual into a grand library to serve as shelving and retrieving books. Inspired by media such as Jonathan Strange & Mr Norrell, Over the Garden Wall, and Otherside Picnic. Writings like Mark Fisher's Weird & Eerie, Garth Nix's Abhorsen series, and TTRPG Changeling: THe Lost, the player can either delve deep into the mysterious library or look to escape and take their chances in the dangerously uncanny wilds.
+Fernweh's Athenaeum (or Fernweh Dérive)  is set in a dark surreal fae land, where creatures have unfamiliar temperaments and whims; the player character starts off as a freshly fetched individual into a grand library to serve as shelving and retrieving books. Inspired by media such as Jonathan Strange & Mr Norrell, Over the Garden Wall, and Otherside Picnic. Writings like Mark Fisher's Weird & Eerie, Garth Nix's Abhorsen series, and TTRPG Changeling: THe Lost, the player can either delve deep into the mysterious library or look to escape and take their chances in the dangerously uncanny wilds.
 
 **Core design thesis**: unstable
 system agnostic and ever-changing
@@ -141,6 +141,7 @@ Time blurs, you are unsure if you have a knack for this work since you've been h
 Occasionally, you catch a glimpse through a window of the marvellous or horrid outside. Will you. ever leave this place, especially to brave such landscapes and entities of unfamiliar temperaments, quandaries, and dangers? There seem to be ever-changing rules of violence, reciprocity, and etiquette.
 One thing you notice is that these books sometimes speak, sometimes provide helpful insights and words which you can harness to improve your work and will.
 THe one thing you know for sure is you will get out of here one way either through the magic of the library or the hedged realms outside.
+You are not sure it you will ever return home, but surely you must try, and if unsuccessful you will at least be closer to understanding.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Daemon Dolls
-description: Traditional Roguelike Prototype 1
+description: Cyberpunk Traditional Roguelike Prototype 1
 img: assets/img/ProjectPhotos/Bleh3.png
 importance: 1
 category: Games
