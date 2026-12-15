@@ -8,7 +8,6 @@ category: Games
 related_publications: false
 tags: [DaemonDolls, game-development, traditional-roguelike]
 toc:
-  toc:
   - name:1. Premise & Design Thesis 
   - name: 1.1 Core Gameplay Loop
     subsections:
