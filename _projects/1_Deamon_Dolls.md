@@ -2,10 +2,11 @@
 layout: page
 title: Daemon Dolls
 description: Traditional Roguelike Prototype 1
-img: assets/img/ProjectPhotos/Bleh.png
+img: assets/img/ProjectPhotos/Bleh3.png
 importance: 1
 category: Games
 related_publications: true
+tags: [DaemonDolls, game-development, traditional-roguelike]
 ---
 
 # Daemon Dolls 
@@ -113,10 +114,10 @@ You can also put regular text between your rows of images, even citations.
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/ProjectPhotos/Bleh3.png" title="example image" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/ProjectPhotos/Bleh.png" title="example image" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
