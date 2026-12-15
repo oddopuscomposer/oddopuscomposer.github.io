@@ -1,12 +1,14 @@
 ---
 layout: page
 title:  Fernweh's Athenaeum Dérive 
-description: A fae wild traditional roguelike
+description: A fae wild traditional roguelike prototype 2
 img:
 importance: 2
 category: Games
 giscus_comments: true
 tags: [FernwehsAthenaeum, game-development, traditional-roguelike]
+toc:
+  sidebar: left 
 ---
 
 # Fernweh's Athenaeum

@@ -5,13 +5,17 @@ description: Cyberpunk Traditional Roguelike Prototype 1
 img: assets/img/ProjectPhotos/Bleh3.png
 importance: 1
 category: Games
-related_publications: true
+related_publications: false
 tags: [DaemonDolls, game-development, traditional-roguelike]
+toc:
+  sidebar: left 
 ---
 
 # Daemon Dolls 
 
 *A cyberpunk traditional roguelike prototype exploring queer embodiment, assembly, and surveillance through structural convention rather than surface representation*
+
+Tags: [PhD Studies](https://), [Daemon Dolls Related Posts](https://).
 
 ### 1. Premise & Design Thesis 
 
@@ -138,7 +142,7 @@ Outside your apartment, monolithic brutalist buildings of sharp geometric angles
 
 ---
 
-**This is the first section of my design document on Prototype 1 with some goal tregectory and progress updates. If you would like to delve deeper into nitty gritty rainsoaked neon lit patinaed the utter mess of world-building and lore I have for this game, please feel free to check out my full document for this project here.**
+**This is the first section of my design document on Prototype 1 with some goal tregectory and progress updates. If you would like to delve deeper into nitty gritty rainsoaked neon lit patinaed the utter mess of world-building and lore I have for this game, please feel free to check out my [full document for this project here]({{ '/assets/pdf/paper.pdf' }}).**
 
 
 
