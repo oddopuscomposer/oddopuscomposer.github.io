@@ -4,7 +4,7 @@ title: Optimistic Apocalypse
 description: A quirky concept album about falling in love with monsters
 img:
 importance: 6
-category: Games
+category: Music
 ---
 
 This Project page is in the works. This is for the concept album Optimistic Apocalypse, a quirky indie rock album.
