@@ -161,6 +161,11 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/How_To_Lie_With_Maps/";
+            },},{id: "books-infra-arcana",
+          title: 'Infra Arcana',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/InfraArcana/";
             },},{id: "books-inkenfell",
           title: 'Inkenfell',
           description: "",
@@ -191,6 +196,11 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/Nethack/";
+            },},{id: "books-princessrl",
+          title: 'PrincessRL',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/PrincessRL/";
             },},{id: "books-procedural-generation-in-game-design",
           title: 'Procedural Generation in Game Design',
           description: "",
@@ -333,12 +343,12 @@ ninja.data = [{
           title: 'Daemon Dolls',
           description: "Traditional Roguelike Prototype 1",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/1_project/";
-            },},{id: "projects-philanthropic-ghost",
-          title: 'Philanthropic Ghost',
+              window.location.href = "/projects/1_Deamon_Dolls/";
+            },},{id: "projects-fernweh-39-s-athenaeum",
+          title: 'Fernweh&amp;#39;s Athenaeum',
           description: "a project with a background image and giscus comments",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2_project/";
+              window.location.href = "/projects/2_FernwehsAthenaeum/";
             },},{id: "projects-project-3-with-very-long-name",
           title: 'project 3 with very long name',
           description: "a project that redirects to another website",
