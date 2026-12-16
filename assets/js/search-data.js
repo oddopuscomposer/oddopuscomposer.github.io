@@ -341,14 +341,14 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "projects-daemon-dolls",
           title: 'Daemon Dolls',
-          description: "Cyberpunk Traditional Roguelike Prototype 1",
+          description: "A cyberpunk traditional roguelike PhD prototype 1",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_Deamon_Dolls/";
-            },},{id: "projects-fernweh-39-s-athenaeum-dérive",
-          title: 'Fernweh&amp;#39;s Athenaeum Dérive',
+            },},{id: "projects-ex-liberus-fernweh",
+          title: 'Ex Liberus Fernweh',
           description: "A fae wild traditional roguelike prototype 2",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2_FernwehsAthenaeum/";
+              window.location.href = "/projects/2_Ex_Liberis_Fernweh/";
             },},{id: "projects-prototype-3",
           title: 'Prototype 3',
           description: "Traditional Roguelike Prototype 3",
