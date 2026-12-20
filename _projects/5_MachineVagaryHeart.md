@@ -7,7 +7,11 @@ importance: 5
 category: Games
 ---
 
-Page in progress.
+**Page in progress.**
+
+I decided to explore making a game in the GB Studio engine, which was delightful in its restriction but freeing in its accessible event based coding and minimal pixel art capabilities.
+
+Narrative Pensive Apocalyptic Puzzler
 
 To give your project a background in the portfolio page, just add the img tag to the front matter like so:
 
