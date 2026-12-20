@@ -17,11 +17,11 @@ toc:
 
 ### 1. Premise & Design Thesis 
 
-*Ex Liberus Fernweh: an Athenaeum Dérive* is set in a dark surreal fae land, where creatures have unfamiliar temperaments and whims; the player character starts off as a freshly fetched individual into a grand library to serve as shelving and retrieving books. Inspired by media such as Jonathan Strange & Mr Norrell, Over the Garden Wall, and Otherside Picnic. Writings like Mark Fisher's Weird & Eerie, Garth Nix's Abhorsen series, and TTRPG Changeling: THe Lost, the player can either delve deep into the mysterious library or look to escape and take their chances in the dangerously uncanny wilds.
+*Ex Liberus Fernweh: an Athenaeum Dérive* is set in a dark surreal fae land, where creatures have unfamiliar temperaments and whims; the player character starts off as a freshly fetched individual into a grand library to serve as shelving and retrieving books. Inspired by media such as Jonathan Strange & Mr Norrell, Over the Garden Wall, and Otherside Picnic. Writings like Mark Fisher's Weird & Eerie, Garth Nix's Abhorsen series, and TTRPG Changeling: The Lost, the player can either delve deep into the mysterious library or look to escape and take their chances in the dangerously uncanny wilds.
 
 **Core design thesis**: unstable
 system agnostic and ever-changing
-tiles all might have unique benefit, this is to mimic the clever strategy of wordplay and bond/pacts. You must use your enviroment to your advantage each location might have different buffs and debuffs
+tiles all might have unique benefit, this is to mimic the clever strategy of wordplay and bond/pacts. You must use your environment to your advantage each location might have different buffs and debuffs
 unreliable narration
 
 ### 1.1 Core Gameplay Loop 
@@ -49,9 +49,9 @@ unreliable narration
 - [ ] Procedural World
   - [ ] Library
     - [ ] 6 Layers of delving
-     - [ ] each level ages until it give way to more cavernlike results with more dangerious things lurking and more powerful books
+     - [ ] each level ages until it give way to more cavern-like results with more dangerous things lurking and more powerful books
     - [ ] Books
-        - [ ] Title, author, text snippit
+        - [ ] Title, author, text snippet
         - [ ] Status effect
   - [ ] Fae Wilds
     - [ ] Woven Paths (celtic knows, woven mazes,)
@@ -64,7 +64,7 @@ unreliable narration
   - [ ] Non-Euclidean architecture
   - [ ] Entity Placement
   - [ ] Portals, dream stitching, looping
-  - [ ] Enviromental tiles
+  - [ ] Environmental tiles
     - [ ]  effects (lava, algae, ice, etc.)
     - [ ]  effects and traps
     - [ ] Weather (mostly visual)  

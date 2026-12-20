@@ -16,7 +16,7 @@ Tags: [PhD Studies](https://), [Daemon Dolls Related Posts](https://).
 
 ## 1. Premise & Design Thesis 
 
-Daemon Dolls is set in a stratified, technofascist near-future city, blending cyberpunk vibes, Judge Dredd–style total-discretion policing, and Frankenstein-adjacent biotechnological assembly, filtered through 80s retrofuturist aesthetics inspired by Blade Runner, Ghost in a Shell, TTRPGs such as Transhuman Space & Cyberpunk 2020. 
+Daemon Dolls is set in a stratified, technofascist near-future city, blending cyberpunk vibes, Judge Dredd–style total-discretion policing, and Frankenstein-adjacent biotechnological assembly, filtered through 80s retrofuturist aesthetics inspired by Neuromancer, films Blade Runner and Ghost in a Shell, and TTRPGs such as Transhuman Space & Cyberpunk 2020. 
 
 **Core design thesis**: cyberpunk as a genre has a few well-worn tropes such as treating heavy body modification as signalling loss of humanity through concepts such as cyberpsychosis1. This project is deliberate in the inverting of that trope: augmentation is accumulation, affirmation, and potentially powerful - not harmful erosion. This reversal is one of the project's central, legible acts of queering the genre's design structure, echoing Paul Preciado's argument that technological and chemical self-modification is how a body becomes more truly itself, not less. Similarly, we have a right to and must generate our own self-definition, reflecting Susan Stryker's Monstrous Rage in the face of a system utilising glitches, as described by Legacy Russel, since it is not built for us but surveils us in a Foucauldian panopticon. 
 
@@ -35,6 +35,7 @@ The player character wakes up in the apartment, a safe space that is the only st
 
 #### Map of Development
 
+{% details Development Goals%}
 {% tabs Checklist %}
 {% tab Checklist Goals %}
 ** The Baseline Development Goals **
@@ -92,6 +93,7 @@ The player character wakes up in the apartment, a safe space that is the only st
 
 {% endtab %}
 {% endtabs %}
+{% enddetails %}
 
 ### 1.2 Queer Theory & Traditional Conventions
 
