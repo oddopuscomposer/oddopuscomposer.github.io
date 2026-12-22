@@ -297,7 +297,7 @@ fn main() {
 
 <div class="row mt-2">
     <div class="col-sm-4 pr-md-4 pl-0">
-        {% include figure.liquid loading="eager" path="assets/img/blog_images/TimMontyPython.gif" class="float-right img-fluid rounded" max-width="268px" title="Druid Saying My Name is Tim from Monty Python's film The Holy Grail" %}
+        {% include figure.liquid loading="eager" path="assets/img/blog_images/TimMontyPython.gif" class="float-right img-fluid rounded" max-width="300px" title="Druid Saying My Name is Tim from Monty Python's film The Holy Grail" %}
     </div>
     <div class="col-sm mt-2 mt-md-0">
     <p>
