@@ -191,7 +191,7 @@ So there can be fun in authoring a character's sobriquet Scarlet Dewinter, to a 
 
 Nuns all get their Mary name; their second name is preceded by mother. Additionally, in Catholicism, you have popes taking on names, and it is about legacy and building on top of the previous predecessors' vibe of their work or personality. Much like the Roman cognomen surnames during ancient times.
 </p>
-<aside><p>“What's in a name? That which we call a rose by any other name would smell as sweet.”<em> ― William Shakespeare, Romeo and Juliet</em></p></aside>
+<aside><p>"What's in a name? That which we call a rose by any other name would smell as sweet."<em> - William Shakespeare, Romeo and Juliet</em></p></aside>
 <p>We, of course, can generate our own theophorics, non-denominational and otherwise, for our zealots and clerics. Beloved of, bestowed by, blessed by, blessing from, is the spirit of, beloved of, eternal dweller of %deity% splendour of, %deity% faithful to, guided by, handmaid of, protected by, provided by,  warrior of, etc.</p>
 {% include figure.liquid loading="eager" path="assets/img/blog_images/ZotePrecept32.png" class="img-fluid rounded z-depth-1" title="Precept Thirty-TwpNames have power, and so to name something is to grant it power. I myself named my nail 'Life Ender'. Do not steal the name I came up with! Invent your own! - Zote the Mighty" %}
 <div class="row justify-content-sm-center">Hollow Knight, 2017</div>
@@ -200,15 +200,15 @@ Nuns all get their Mary name; their second name is preceded by mother. Additiona
 
 *Below there is code and a live webplayer of said code in drop downs so you can see some of the theory in action!*
 
-It all comes down to data banks: word pools, phrase corpora. The real work is vetting, reviewing, and shaping that content so the results land — both structurally and tonally. Writing in your own voice keeps generated output from feeling dry or textbook-flat. Make it interesting — which, incidentally, is also what my dissertation advisors keep begging me to do.
+It all comes down to data banks: word pools, phrase corpora. The real work is vetting, reviewing, and shaping that content so the results land - both structurally and tonally. Writing in your own voice keeps generated output from feeling dry or textbook-flat. Make it interesting - which, incidentally, is also what my dissertation advisors keep begging me to do.
 
 The substrate of data your system draws from is where most of your authorial voice and aesthetic tone actually comes from.
 
 Dr. Michael Cook, in his essay "Ethical Procedural Generation", points out how much a small template decision can reveal. Take a tombstone generator: "Here lies %name% and %name%, forever in love." Are your name pools split by gender? Do you draw one from each pool, or pull freely from a shared list? That single choice quietly answers a much bigger question — whether your game world includes same-sex couples, or even allows them to be buried together. A throwaway extension to a template ends up making a real statement about your world, whether you meant it to or not.<d-footnote>Short, Tanya X., and Tarn Adams, editors. Procedural Storytelling in Game Design. CRC Press, Taylor & Francis Group, 2019.</d-footnote>
 
-This pairs well with Bo Ruberg's observation that games communicate meaning not just through what's shown on screen, but through their underlying systems — as game scholar Ian Bogost argues, procedural systems themselves "make arguments and communicate ideologies," invoking political, social, and cultural values. And: "We must also think about how experiences of difference can be given voice (or once again be silenced) by video games' seemingly non-representational elements, such as their interactive systems, their controls, and their underlying computational logics."<d-footnote>Ruberg, Bo. Video Games Have Always Been Queer. New York University Press, 2019</d-footnote>
+This pairs well with Bo Ruberg's observation that games communicate meaning not just through what's shown on screen, but through their underlying systems - as game scholar Ian Bogost argues, procedural systems themselves "make arguments and communicate ideologies," invoking political, social, and cultural values. And: "We must also think about how experiences of difference can be given voice (or once again be silenced) by video games' seemingly non-representational elements, such as their interactive systems, their controls, and their underlying computational logics."<d-footnote>Ruberg, Bo. Video Games Have Always Been Queer. New York University Press, 2019</d-footnote>
 
-First, a simple concatenation exercise: connecting strings — in this case, words. We'll take a small pool of forenames and surnames and randomly pair them up to see what we get. Behold our majestic results.
+First, a simple concatenation exercise: connecting strings - in this case, words. We'll take a small pool of forenames and surnames and randomly pair them up to see what we get. Behold our majestic results.
 
 {% details Click here to look at and run code%}
 
@@ -293,18 +293,26 @@ fn main() {
 
 {% enddetails %}
 
-
 *Above is a web player in the drop down of the rust code in action that you can run yourself!*
 
-Our first results are pretty flavorless on their own — let's add a layer of concatenation to the surname to bring in some surprise. But ee could just keep adding names to the pool, but a more efficient (and more fun) approach is to add a second layer of concatenation to the surname itself.
+<div class="row mt-2">
+    <div class="col-sm-4 pr-md-4 pl-0">
+        {% include figure.liquid loading="eager" path="assets/img/blog_images/TimMontyPython.gif" class="float-right img-fluid rounded" max-width="300px" title="Druid Saying My Name is Tim from Monty Python's film The Holy Grail" %}
+    </div>
+    <div class="col-sm mt-2 mt-md-0">
+    <p>
+Our first results are pretty flavorless on their own, so let's add a layer of concatenation to the surname to bring in some surprise. We could just keep adding names to the pool, but a more efficient (and more fun) approach is to add a second layer of concatenation to the surname itself.
+    </p>
+    </div>
+</div>
 
-String concatenation is the workhorse for generating unique identifiers — for people first, and eventually places and other things. I capitalized things to make the names read a bit cleaner — that'll also matter more as results get longer. This is a simple 10x10 pool, giving us 100 possible combinations — and even at that scale, patterns start repeating fast enough to break the illusion.
+String concatenation is the workhorse for generating unique identifiers - for people first, and eventually places and other things. I capitalized things to make the names read a bit cleaner - that'll also matter more as results get longer. This is a simple 10x10 pool, giving us 100 possible combinations - and even at that scale, patterns start repeating fast enough to break the illusion.
 
 We'll build two datasets to work from: one leaning fantasy-epic (magic names, grand epithets), and one leaning modern (honorifics, more grounded names).
 <div class="row mt-2">
     <div class="col-8 mt-2 mt-md-0">
-    Each of those datasets gets concatenated into a larger result — and the more layers of concatenation we stack, the more variety we get from the same underlying pool.
-    Something perhaps 5x5 Buffy-style: like forename × surname × honorific × reputation × location.
+    Each of those datasets gets concatenated into a larger result - and the more layers of concatenation we stack, the more variety we get from the same underlying pool.
+    Something perhaps 5x5 Buffy-style: like forename x surname x honorific x reputation x location.
     </div>
     <div class="col-4 mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/blog_images/5by5.gif" class="float-right img-fluid rounded z-depth-1" max-width="268px" title="Faith from Buffy the Vampire Slayer TV show saying 5 by 5." %}
