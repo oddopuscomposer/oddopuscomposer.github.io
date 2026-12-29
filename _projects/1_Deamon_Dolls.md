@@ -60,7 +60,7 @@ The player character wakes up in the apartment, a safe space that is the only st
   - [ ] Bump Attack (Melee)
   - [ ] Ranged
     - [ ] Bullets
-  - [ ] Hack System
+  - [ ] Hack System - what would cyberpunkness be without a hacking mechanic?
     - [ ] Z-axis Grid Map
   - [ ] Surveillance mechanic (NPCs/cameras can have field of view and opinions)
 - [ ] Procedural World
@@ -85,7 +85,6 @@ The player character wakes up in the apartment, a safe space that is the only st
   - [ ] Body Modification Wetwear
   - [ ] Weapons
   - [ ] Armor
-<aside>what would cyberpunkness be without a hacking mechanic</aside>
 
 {% endtab %}
 {% tab Checklist StretchGoals %}
