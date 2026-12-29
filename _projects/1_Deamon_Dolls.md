@@ -10,11 +10,11 @@ tags: [DaemonDolls, game-development, traditional-roguelike]
 
 toc:
   - name: Premise & Design Thesis 
-  - name: 1.1 Core Gameplay Loop
+  - name: Core Gameplay Loop
     subsections:
         - name: Map of Development (Drop Down)
-  - name: 1.2 Queer Theory & Traditional Conventions
-  - name: 1.3 General Narrative Hook 
+  - name: Queer Theory & Traditional Conventions
+  - name: General Narrative Hook 
   - name: Full Design Document
   
 ---
@@ -102,7 +102,7 @@ The player character wakes up in the apartment, a safe space that is the only st
 {% endtab %}
 {% endtabs %}
 {% enddetails %}
-<br>
+
 
 ### 1.2 Queer Theory & Traditional Conventions
 
