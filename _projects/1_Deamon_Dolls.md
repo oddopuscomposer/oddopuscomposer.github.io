@@ -7,6 +7,7 @@ importance: 1
 category: Games
 related_publications: false
 tags: [DaemonDolls, game-development, traditional-roguelike]
+tabs: true
 
 toc:
   - name: Premise & Design Thesis 
@@ -44,6 +45,7 @@ The player character wakes up in the apartment, a safe space that is the only st
 #### Map of Development (Drop Down)
 
 {% details Development Goals%}
+
 {% tabs Checklist %}
 {% tab Checklist Goals %}
 ** The Baseline Development Goals **
@@ -88,6 +90,7 @@ The player character wakes up in the apartment, a safe space that is the only st
 
 {% endtab %}
 {% tab Checklist StretchGoals %}
+
 ** Stretch Goals (no particular order) **
 - [ ] City layering (skybridges) and underground gritty community
 - [ ] Tool Tip context for any tile
@@ -99,7 +102,9 @@ The player character wakes up in the apartment, a safe space that is the only st
 - [ ] City building view upon entry (to give a hint of number of floors and level size adjustment)
 
 {% endtab %}
+
 {% endtabs %}
+
 {% enddetails %}
 
 
