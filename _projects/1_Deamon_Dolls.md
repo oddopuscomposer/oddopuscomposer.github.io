@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: distill
 title: Daemon Dolls
 description: A cyberpunk traditional roguelike PhD prototype 1
 img: assets/img/ProjectPhotos/Bleh3.png
@@ -15,6 +15,8 @@ Tags: [PhD Studies](https://), [Daemon Dolls Related Posts](https://).
 *A cyberpunk traditional roguelike prototype exploring queer embodiment, assembly, and surveillance through structural convention rather than surface representation*
 
 ## 1. Premise & Design Thesis 
+
+<d-footnote>Johnson, Mark R. _The Unpredictability of Gameplay_. Bloomsbury Academic, 2018, https://doi.org/10.5040/9781501321597.</d-footnote>
 
 Daemon Dolls is set in a stratified, technofascist near-future city, blending cyberpunk vibes, Judge Dredd–style total-discretion policing, and Frankenstein-adjacent biotechnological assembly, filtered through 80s retrofuturist aesthetics inspired by Neuromancer, films Blade Runner and Ghost in a Shell, and TTRPGs such as Transhuman Space & Cyberpunk 2020. 
 
@@ -33,7 +35,7 @@ The player character wakes up in the apartment, a safe space that is the only st
 -    Across runs, only the apartment, its stored contents, and the character's docket - the system's memory of you - have the potential to persist. This might be reflected in mere 'digital ghosts' or 'echoes' referencing a previous playthrough. 
 -   Loose Win Condition: while the game can continue indefinitely, such is often the nature of Roguelikes, the planned loose win condition to retrieve your own uncorrupted origin-file from the deepest, most heavily-ICE'd4 layer of netspace only accessible after breaking into a corporate headquarters, destroying 3 data centres, and ultimately freeing yourself from the collected profile of you.  
 
-#### Map of Development
+#### Map of Development (Drop Down)
 
 {% details Development Goals%}
 {% tabs Checklist %}
@@ -94,6 +96,7 @@ The player character wakes up in the apartment, a safe space that is the only st
 {% endtab %}
 {% endtabs %}
 {% enddetails %}
+<br>
 
 ### 1.2 Queer Theory & Traditional Conventions
 
@@ -149,7 +152,7 @@ Outside your apartment, monolithic brutalist buildings of sharp geometric angles
 
 ---
 ### Full Design Document
-**This is the first section of my design document on Prototype 1 with some goal tregectory and progress updates. If you would like to delve deeper into nitty gritty rainsoaked neon lit patinaed the utter mess of world-building and lore I have for this game, please feel free to check out my [full document for this project here]({{ '/assets/pdf/paper.pdf' }}).**
+**This is the first section of my design document on Prototype 1 with some goal trajectory and progress updates. If you would like to delve deeper into the nitty-gritty, rain-soaked, neon-lit, patinated utter mess of world-building and lore I have for this game, please feel free to check out my [full document for this project here]({{ '/assets/pdf/DeamonDoll.pdf' }}).**
 
 
 
