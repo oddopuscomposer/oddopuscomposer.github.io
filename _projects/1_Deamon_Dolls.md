@@ -7,33 +7,39 @@ importance: 1
 category: Games
 related_publications: false
 tags: [DaemonDolls, game-development, traditional-roguelike]
+
 toc:
-  sidebar: left
+  - name: Premise & Design Thesis 
+  - name: 1.1 Core Gameplay Loop
+    subsections:
+        - name: Map of Development (Drop Down)
+  - name: 1.2 Queer Theory & Traditional Conventions
+  - name: 1.3 General Narrative Hook 
+  - name: Full Design Document
+  
 ---
 
 Tags: [PhD Studies](https://), [Daemon Dolls Related Posts](https://).
 *A cyberpunk traditional roguelike prototype exploring queer embodiment, assembly, and surveillance through structural convention rather than surface representation*
 
-## 1. Premise & Design Thesis 
-
-<d-footnote>Johnson, Mark R. _The Unpredictability of Gameplay_. Bloomsbury Academic, 2018, https://doi.org/10.5040/9781501321597.</d-footnote>
+### 1. Premise & Design Thesis 
 
 Daemon Dolls is set in a stratified, technofascist near-future city, blending cyberpunk vibes, Judge Dredd–style total-discretion policing, and Frankenstein-adjacent biotechnological assembly, filtered through 80s retrofuturist aesthetics inspired by Neuromancer, films Blade Runner and Ghost in a Shell, and TTRPGs such as Transhuman Space & Cyberpunk 2020. 
 
-**Core design thesis**: cyberpunk as a genre has a few well-worn tropes such as treating heavy body modification as signalling loss of humanity through concepts such as cyberpsychosis1. This project is deliberate in the inverting of that trope: augmentation is accumulation, affirmation, and potentially powerful - not harmful erosion. This reversal is one of the project's central, legible acts of queering the genre's design structure, echoing Paul Preciado's argument that technological and chemical self-modification is how a body becomes more truly itself, not less. Similarly, we have a right to and must generate our own self-definition, reflecting Susan Stryker's Monstrous Rage in the face of a system utilising glitches, as described by Legacy Russel, since it is not built for us but surveils us in a Foucauldian panopticon. 
+**Core design thesis**: cyberpunk as a genre has a few well-worn tropes such as treating heavy body modification as signalling loss of humanity through concepts such as cyberpsychosis<d-footnote>In a Ship of Theseus kind of way, the more modification you do, the less human or humanity you have until you give way to madness.</d-footnote>. This project is deliberate in the inverting of that trope: augmentation is accumulation, affirmation, and potentially powerful - not harmful erosion. This reversal is one of the project's central, legible acts of queering the genre's design structure, echoing Paul Preciado's argument that technological and chemical self-modification is how a body becomes more truly itself, not less. Similarly, we have a right to and must generate our own self-definition, reflecting Susan Stryker's Monstrous Rage in the face of a system utilising glitches, as described by Legacy Russel, since it is not built for us but surveils us in a Foucauldian panopticon. 
 
 ### 1.1 Core Gameplay Loop 
 
-The player character wakes up in the apartment, a safe space that is the only static location, before moving through the city (meatspace2) or diving into cyberspace (The Grid™) generate spaces with encounters gated by faction disposition, and Judge/camera coverage.
+The player character wakes up in the apartment, a safe space that is the only static location, before moving through the city (meatspace<d-footnote>We’ll call it that, that’s how we know its cyberpunk 🙃.</d-footnote>) or diving into cyberspace (The Grid™) generate spaces with encounters gated by faction disposition, and Judge/camera coverage.
 -   Combat, when it happens, resolves through a ‘queered bump system’ rather than being the default outcome of proximity. Weapons and hardware have an emergent narrative lexia that is procedurally generated. 
 -    Loot, credit, and reputation accumulate within a run: 
 -    Character Modification comes in several levels: 
 -    software is freely reversible 
 -    wetware is a temporary risk/reward consumable choice 
 -    hardware is a permanent commitment usually made back at the apartment or a chop shop 
--    The run ends in grid net-death (partial, recoverable) or meat-death (full permadeath)3 
+-    The run ends in grid net-death (partial, recoverable) or meat-death (full permadeath)<d-footnote>Perhaps this might be able to be mitigated only by a rare Ghosting Backup Chip, if installed? Additional mechanic idea…</d-footnote>
 -    Across runs, only the apartment, its stored contents, and the character's docket - the system's memory of you - have the potential to persist. This might be reflected in mere 'digital ghosts' or 'echoes' referencing a previous playthrough. 
--   Loose Win Condition: while the game can continue indefinitely, such is often the nature of Roguelikes, the planned loose win condition to retrieve your own uncorrupted origin-file from the deepest, most heavily-ICE'd4 layer of netspace only accessible after breaking into a corporate headquarters, destroying 3 data centres, and ultimately freeing yourself from the collected profile of you.  
+-   Loose Win Condition: while the game can continue indefinitely, such is often the nature of Roguelikes, the planned loose win condition to retrieve your own uncorrupted origin-file from the deepest, most heavily-ICE'd<d-footnote>*Intrusion Countermeasures Electronics* – basically digital security programs which defend from hacking </d-footnote> layer of netspace only accessible after breaking into a corporate headquarters, destroying 3 data centres, and ultimately freeing yourself from the collected profile of you.  
 
 #### Map of Development (Drop Down)
 
@@ -100,7 +106,7 @@ The player character wakes up in the apartment, a safe space that is the only st
 
 ### 1.2 Queer Theory & Traditional Conventions
 
-Part of the crux of this triangulation of prototype development is exploring different methods of mapping queer embodiment theory onto established traditional roguelike conventions5 to guide development. I wanted to share my current exploration intersection thoughts and stacks of development that might be resonating at those junctions. 
+Part of the crux of this triangulation of prototype development is exploring different methods of mapping queer embodiment theory onto established traditional roguelike conventions<d-footnote>The ones I have defined as a reminder are: Procedural Generation, Permadeath, Turn-Based Actions, Grid Based Architecture, & Character-centric Identity.</d-footnote> to guide development. I wanted to share my current exploration intersection thoughts and stacks of development that might be resonating at those junctions. 
 
 **Reclamation of the Monstrous Body and Self Definition (Character-centric Identity)**
 Preciado's personal augmentation and Stryker's self-definition. This informs the equipment system of wetwear and self-adjustment modifications of body consumables and continues as statement of inversion of the cyberpsychosis trope of transhumanist dystopic sci-fi. 
@@ -140,7 +146,7 @@ You can also put regular text between your rows of images, even citations.
 
 ### 1.3 General Narrative Hook 
 
-The year is 2101; climate change destroyed most natural resources, repugnant politicians and their fearful idiot mass of obsequious followers were swept away by a new evil - the catastrophe of resources and infrastructure led to the mega-corporations, their looming skywalks over the darkened, gritty depths of the undercity, bathed in smog and dressed in twilight. These megacorporations  and their celebrity say they "saved us" when they, in fact, caused the downfall in the first place, a new veneer on this week's facelifted demagogue technofascist. 
+The year is 2101; climate change destroyed most natural resources, repugnant politicians and their fearful idiot mass of obsequious followers were swept away by a new evil - the catastrophe of resources and infrastructure led to the mega-corporations, their looming skywalks over the darkened, gritty depths of the undercity, bathed in smog and dressed in twilight. These megacorporations and their celebrity say they "saved us" when they, in fact, caused the downfall in the first place, a new veneer on this week's facelifted demagogue technofascist. 
 
 Occasionally, a few figureheads get devoured by their own systems of oppression, providing just enough publicly marketed catharsis, while the world continues to slip further into an open post-capitalist panopticism of dominance, a hauntology of artificial phantoms echoed by computative power of bickering authoritarian firms, choking humanity and bleeding the empathy, ultimately killing hope in the day-to-day zen-like acceptance of the struggles lasting over 75 years now. All this is monitored by AI and a corporatocracy militia with scraps scrounged and fought over by street gangs. The occasionally blissfully ignorant tech cultist or normie might catch a glimpse through the looking glass into the veil of ones and zeros living in the walls of this city. 
 
