@@ -152,7 +152,7 @@ Outside your apartment, monolithic brutalist buildings of sharp geometric angles
 
 ---
 ### Full Design Document
-**This is the first section of my design document on Prototype 1 with some goal trajectory and progress updates. If you would like to delve deeper into the nitty-gritty, rain-soaked, neon-lit, patinated utter mess of world-building and lore I have for this game, please feel free to check out my [full document for this project here]({{ '/assets/pdf/DeamonDoll.pdf' }}).**
+This is the first section of my design document on Prototype 1 with some goal trajectory and progress updates. If you would like to delve deeper into the nitty-gritty, rain-soaked, neon-lit, patinated utter mess of world-building and lore I have for this game, **please feel free to check out my [full document for this project here]({{ '/assets/pdf/DeamonDoll.pdf' }}).**
 
 
 
