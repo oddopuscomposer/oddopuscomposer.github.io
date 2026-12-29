@@ -1,11 +1,22 @@
 ---
-layout: page
-title: The Machines Vagary Heart
+layout: distill
+title: The Vagary Transducer
 description: A Game Boy post-apocalypse puzzle game
 img: 
-importance: 5
+importance: 4
 category: Games
+tags: vagary-transducer, game-development, puzzle-adventure
+tabs: true
+
+toc:
+  - name: Premise & Design Thesis 
+  - name: Core Gameplay Loop
+    subsections:
+        - name: Map of Development (Drop Down)
+  - name: General Narrative 
+
 ---
+*La machine est la dévoreuse de cœurs.*
 
 **Page in progress.**
 
@@ -13,14 +24,66 @@ I decided to explore making a game in the GB Studio engine, which was delightful
 
 Narrative Pensive Apocalyptic Puzzler
 
-To give your project a background in the portfolio page, just add the img tag to the front matter like so:
+### Premise & Design Thesis 
 
-    ---
-    layout: page
-    title: project
-    description: a project with a background image
-    img: /assets/img/12.jpg
-    ---
+### Core Gameplay Loop 
+
+#### Map of Development (Drop Down)
+{% details Development Goals%}
+
+{% tabs Checklist %}
+{% tab Checklist Goals %}
+** The Baseline Development Goals **
+- [ ] Basic Game Systems
+    - [ ] UI
+        - [ ] Internal Dialogue
+    - [ ] Menu
+        - [ ] Start screen & options menu (quit, keybindings, sound off)
+        - [ ] Save / Load
+- [ ] Narrative
+    - [x] Room One
+    - [ ] Room Two
+- [ ] Conflict Systems
+  - [ ] Puzzles
+    - [ ] Puzzle One Switches (Reverse)
+    - [ ] Puzzle Two Mirror
+    - [ ] Puzzle Three Match
+    - [ ] Puzzle Four Mismatch Lock in
+    - [ ] Puzzle Five Binary
+    - [ ] Puzzle Six Timed Clock
+    - [ ] Puzzle Seven Pattern
+    - [ ] Puzzle Eight Mismatch
+    - [ ] Puzzle nine
+    - [ ] Puzzle Ten Button Press
+- [ ] Graphics
+  - [ ] Top Down World
+  - [ ] UI
+    - [ ] Puzzle Elements
+    - [ ] Font
+- [ ] Music
+  - [ ] Room One
+  - [ ] Room Two
+  - [ ] Alt Track
+  - [ ] UI Sound Effects?
+
+{% endtab %}
+{% tab Checklist StretchGoals %}
+
+** Stretch Goals (no particular order) **
+- [ ] City layering (skybridges) and underground gritty community
+- [ ] Tool Tip context for any tile
+- [ ] Weather and environmental effects 
+- [ ] Save and loading (addition menu option) 
+- [ ] End goal win condition (simply destroy three data centres at the top of different skyscrapers?) 
+- [ ] Alt graphics in option menu
+- [ ] Adding sound, radio referencing 
+- [ ] City building view upon entry (to give a hint of number of floors and level size adjustment)
+
+{% endtab %}
+
+{% endtabs %}
+
+{% enddetails %}
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
@@ -66,17 +129,5 @@ Just wrap your images with `<div class="col-sm">` and place them inside `<div cl
 To make images responsive, add `img-fluid` class to each; for rounded corners and shadows use `rounded` and `z-depth-1` classes.
 Here's the code for the last row of images above:
 
-{% raw %}
 
-```html
-<div class="row justify-content-sm-center">
-  <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-  <div class="col-sm-4 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-</div>
-```
-
-{% endraw %}
+### General Narrative 
