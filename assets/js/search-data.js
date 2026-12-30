@@ -359,8 +359,8 @@ ninja.data = [{
           description: "A Dream Mapped Fabled World",
           section: "Projects",handler: () => {
               window.location.href = "/projects/4_Figments/";
-            },},{id: "projects-the-machines-vagary-heart",
-          title: 'The Machines Vagary Heart',
+            },},{id: "projects-the-vagary-transducer",
+          title: 'The Vagary Transducer',
           description: "A Game Boy post-apocalypse puzzle game",
           section: "Projects",handler: () => {
               window.location.href = "/projects/5_MachineVagaryHeart/";
