@@ -344,9 +344,9 @@ ninja.data = [{
           description: "A cyberpunk traditional roguelike PhD prototype 1",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_Deamon_Dolls/";
-            },},{id: "projects-ex-liberus-fernweh",
-          title: 'Ex Liberus Fernweh',
-          description: "A fae wild traditional roguelike prototype 2",
+            },},{id: "projects-",
+          title: '',
+          description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_Ex_Liberis_Fernweh/";
             },},{id: "projects-prototype-3",
