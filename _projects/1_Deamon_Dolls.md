@@ -6,7 +6,8 @@ img: assets/img/ProjectPhotos/Bleh3.png
 importance: 1
 category: Games
 related_publications: false
-tags: [DaemonDolls, game-development, traditional-roguelike]
+tags: daemon-dolls, game-development, traditional-roguelike, queer-game-studies
+categories: Game-Design
 tabs: true
 
 toc:
@@ -19,8 +20,6 @@ toc:
   - name: Full Design Document
   
 ---
-
-Tags: [PhD Studies](https://), [Daemon Dolls Related Posts](https://).
 *A cyberpunk traditional roguelike prototype exploring queer embodiment, assembly, and surveillance through structural convention rather than surface representation*
 
 ### 1. Premise & Design Thesis 
@@ -76,7 +75,7 @@ The player character wakes up in the apartment, a safe space that is the only st
   - [ ] Hideout
   - [ ] Entity Placement
   - [ ] Weather (enviromental effects)
-  - [ ] Radio (signal response and proc-gen barks)
+  - [ ] Radio (signal response and proc-gen barks)     
 - [ ] Procedural People (NPC vectors with basic simple response AI)
   - [ ] Handles (proc-gen names)
   - [ ] Personality

@@ -1,21 +1,28 @@
 ---
-layout: page
+layout: distill
 title:  Ex Liberus Fernweh 
 description: A fae wild traditional roguelike prototype 2
 img:
 importance: 2
 category: Games
 giscus_comments: true
-tags: [ex-liberus-fernweh, game-development, traditional-roguelike]
+tags: ex-liberus-fernweh, game-development, traditional-roguelike, queer-game-studies
+categories: Game-Design
 toc:
-  sidebar: left 
+  - name: Premise & Design Thesis 
+  - name: Core Gameplay Loop
+    subsections:
+        - name: Map of Development (Drop Down)
+  - name: Queer Theory & Traditional Conventions
+  - name: General Narrative Hook 
+  - name: Full Design Document
 ---
 
-# Fernweh's Athenaeum
+## Fernweh's Athenaeum
 
 *A Fae wild dark fantasy traditional roguelike prototype exploring queer embodiment, spatiotemporality, and engagement through structural convention rather than surface representation*
 
-### 1. Premise & Design Thesis 
+### Premise & Design Thesis 
 
 *Ex Liberus Fernweh: an Athenaeum Dérive* is set in a dark surreal fae land, where creatures have unfamiliar temperaments and whims; the player character starts off as a freshly fetched individual into a grand library to serve as shelving and retrieving books. Inspired by media such as Jonathan Strange & Mr Norrell, Over the Garden Wall, and Otherside Picnic. Writings like Mark Fisher's Weird & Eerie, Garth Nix's Abhorsen series, and TTRPG Changeling: The Lost, the player can either delve deep into the mysterious library or look to escape and take their chances in the dangerously uncanny wilds.
 
@@ -24,7 +31,7 @@ system agnostic and ever-changing
 tiles all might have unique benefit, this is to mimic the clever strategy of wordplay and bond/pacts. You must use your environment to your advantage each location might have different buffs and debuffs
 unreliable narration
 
-### 1.1 Core Gameplay Loop 
+### Core Gameplay Loop 
 
 --
 
@@ -54,7 +61,7 @@ unreliable narration
         - [ ] Title, author, text snippet
         - [ ] Status effect
   - [ ] Fae Wilds
-    - [ ] Woven Paths (celtic knows, woven mazes,)
+    - [ ] Woven Paths (celtic knots, woven mazes,)
         - [ ] Environmental movement (air-capacitor)
     - [ ] Patterned stained-glass regions
     - [ ] Devouring Forrest
@@ -89,9 +96,9 @@ unreliable narration
 - [ ] Alt graphics in option menu
 - [ ] Adding soundscapes
 
-### 1.2 Queer Theory & Traditional Conventions currently guiding development. 
+### Queer Theory & Traditional Conventions 
 
-Part of the crux of this triangulation of prototype development is exploring different methods of mapping queer embodiment theory onto established traditional roguelike conventions5. I wanted to share my current exploration intersection thoughts and stacks of development that might be resonating at those junctions. 
+Part of the crux of this triangulation of prototype development is exploring different methods of mapping queer embodiment theory onto established traditional roguelike conventions5 as a means to guide design phiolosphy for development. I wanted to share my current exploration intersection thoughts and stacks of development that might be resonating at those junctions. 
 
 expression
 
@@ -136,7 +143,7 @@ You can also put regular text between your rows of images, even citations.
     You can also have artistically styled 2/3 + 1/3 images, like these.
 </div>
 
-### 1.3 General Narrative Hook 
+### General Narrative Hook 
 
 You have been stolen away to fae lands to work in a great Library. Your captors are pretty much demigods with unknowable whims of desire, emotions, and logic. They feel like they have given you a great service to work in the relative safe walls of the great library returning and retrieving books.
 Time blurs, you are unsure if you have a knack for this work since you've been here a week, or was it a month, years?
@@ -147,4 +154,5 @@ You are not sure it you will ever return home, but surely you must try, and if u
 
 ---
 
-**This is the first section of my design document on Prototype 2 with some goal trajectory and progress updates. If you would like to delve deeper into Fae Wilds of tessellated paths and quiet fervours of errie of the utter mess of world-building and lore I have for this game, please feel free to check out my full document for this project here.**
+### Full Design Document
+This is the first section of my design document on Prototype 2 with some goal trajectory and progress updates. If you would like to delve deeper into Fae Wilds of tessellated paths and quiet fervours of errie of the utter mess of world-building and lore I have for this game, **please feel free to check out my [full document for this project here]({{ '/assets/pdf/DeamonDoll.pdf' }}).**
