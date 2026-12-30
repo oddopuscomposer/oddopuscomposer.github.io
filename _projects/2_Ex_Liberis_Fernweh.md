@@ -2,7 +2,7 @@
 layout: distill
 title:  Ex Liberus Fernweh 
 description: A fae wild traditional roguelike prototype 2
-img:
+img:assets/img/ProjectPhotos/binary.gif
 importance: 2
 category: Games
 giscus_comments: true
@@ -121,7 +121,7 @@ I have less direct and more overall application of Halberstam’s and Freeman’
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/ProjectPhotos/Bleh2.png" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/ProjectPhotos/binary.gif" title="example image" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
